@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLELOCK — every lock you open turns the house 90°</title>
+<link rel="stylesheet" href="css/house.css">
+</head>
+<body>
+<header id="topbar">
+  <div id="brand">TUMBLE<span>LOCK</span></div>
+  <div class="stat" id="stat-timer"><label>TIME</label><strong id="timer">12:00</strong></div>
+  <div class="stat" id="stat-locks"><label>LOCKS</label><strong id="locks">0/3</strong></div>
+  <div class="stat" id="stat-dial"><label>HOUSE</label><strong id="dial">0&deg;</strong></div>
+  <div class="stat" id="stat-clues"><label>CLUES</label><strong id="cluecount">0/9</strong></div>
+  <div id="objective"><label>OBJECTIVE</label><strong id="objective-text">Find a way into the Study.</strong></div>
+</header>
+
+<nav id="roomtabs" aria-label="Rooms"></nav>
+
+<main id="stage">
+  <div id="scene"></div>
+  <div id="say" role="status"></div>
+</main>
+
+<footer id="bottombar">
+  <div id="inventory"><label>IN YOUR HANDS</label><div id="inv-items"></div></div>
+  <div id="satchel"><label>SATCHEL</label><div id="satchel-items"></div></div>
+  <div id="controls">
+    <button id="btn-hint" type="button">HINT <small>&minus;0:30</small></button>
+    <button id="btn-map" type="button">MAP + LOG</button>
+    <button id="btn-mute" type="button">SOUND ON</button>
+    <button id="btn-restart" type="button">RESTART</button>
+  </div>
+</footer>
+
+<div id="overlay" hidden></div>
+<div id="test-result" hidden></div>
+
+<script src="js/inventory-score.js"></script>
+<script src="js/clue-chain.js"></script>
+<script src="js/rooms-hall-pantry.js"></script>
+<script src="js/rooms-study-boiler.js"></script>
+<script src="js/motion-sound.js"></script>
+<script src="js/turn-engine.js"></script>
+<script src="js/map-results.js"></script>
+<script src="js/shot-staging.js"></script>
+</body>
+</html>
